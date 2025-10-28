@@ -230,7 +230,7 @@ export function TokenDiscoveryTable({ tokens, onQuickBuy }: TokenDiscoveryTableP
                         e.stopPropagation();
                         navigate(`/swap?token=${token.symbol}`);
                       }}
-                      className="gap-1.5 border-purple-500/50 bg-purple-500/10 hover:bg-purple-500/20 text-purple-400 hover:text-purple-300"
+                      className="gap-1.5 border-green-500/50 bg-green-500/10 hover:bg-green-500/20 text-green-400 hover:text-green-300"
                       data-testid={`button-swap-${token.symbol}`}
                     >
                       <Zap className="h-3.5 w-3.5" />
@@ -243,7 +243,7 @@ export function TokenDiscoveryTable({ tokens, onQuickBuy }: TokenDiscoveryTableP
                         e.stopPropagation();
                         navigate(`/token/${token.symbol}?mode=limit`);
                       }}
-                      className="gap-1.5 border-blue-500/50 bg-blue-500/10 hover:bg-blue-500/20 text-blue-400 hover:text-blue-300"
+                      className="gap-1.5 border-green-500/50 bg-green-500/10 hover:bg-green-500/20 text-green-400 hover:text-green-300"
                       data-testid={`button-limit-${token.symbol}`}
                     >
                       <BarChart3 className="h-3.5 w-3.5" />

@@ -388,10 +388,10 @@ export default function TokenTradePage() {
               <CardContent className="p-4">
                 <Tabs value={activeTab} onValueChange={(v) => setActiveTab(v as typeof activeTab)} className="w-full">
                   <TabsList className="grid w-full grid-cols-2 bg-zinc-900/50 border border-zinc-800/50">
-                    <TabsTrigger value="swap" className="text-xs data-[state=active]:bg-purple-500/20 data-[state=active]:text-purple-400">
+                    <TabsTrigger value="swap" className="text-xs data-[state=active]:bg-green-500/20 data-[state=active]:text-green-400">
                       Swap
                     </TabsTrigger>
-                    <TabsTrigger value="limit" className="text-xs data-[state=active]:bg-blue-500/20 data-[state=active]:text-blue-400">
+                    <TabsTrigger value="limit" className="text-xs data-[state=active]:bg-green-500/20 data-[state=active]:text-green-400">
                       Limit
                     </TabsTrigger>
                   </TabsList>
@@ -435,7 +435,7 @@ export default function TokenTradePage() {
                           variant="outline"
                           size="sm"
                           onClick={() => setSwapFromAmount("50")}
-                          className="flex-1 text-xs bg-zinc-900/50 border-zinc-700 hover:bg-zinc-800 hover:border-purple-500/50"
+                          className="flex-1 text-xs bg-zinc-900/50 border-zinc-700 hover:bg-zinc-800 hover:border-green-500/50"
                         >
                           50%
                         </Button>
@@ -443,7 +443,7 @@ export default function TokenTradePage() {
                           variant="outline"
                           size="sm"
                           onClick={() => setSwapFromAmount("100")}
-                          className="flex-1 text-xs bg-zinc-900/50 border-zinc-700 hover:bg-zinc-800 hover:border-purple-500/50"
+                          className="flex-1 text-xs bg-zinc-900/50 border-zinc-700 hover:bg-zinc-800 hover:border-green-500/50"
                         >
                           100%
                         </Button>
@@ -634,7 +634,7 @@ export default function TokenTradePage() {
                           variant="outline"
                           size="sm"
                           onClick={() => handlePercentageClick(25)}
-                          className="flex-1 text-xs bg-zinc-900/50 border-zinc-700 hover:bg-zinc-800 hover:border-blue-500/50"
+                          className="flex-1 text-xs bg-zinc-900/50 border-zinc-700 hover:bg-zinc-800 hover:border-green-500/50"
                         >
                           25%
                         </Button>
@@ -642,7 +642,7 @@ export default function TokenTradePage() {
                           variant="outline"
                           size="sm"
                           onClick={() => handlePercentageClick(50)}
-                          className="flex-1 text-xs bg-zinc-900/50 border-zinc-700 hover:bg-zinc-800 hover:border-blue-500/50"
+                          className="flex-1 text-xs bg-zinc-900/50 border-zinc-700 hover:bg-zinc-800 hover:border-green-500/50"
                         >
                           50%
                         </Button>
@@ -650,7 +650,7 @@ export default function TokenTradePage() {
                           variant="outline"
                           size="sm"
                           onClick={() => handlePercentageClick(75)}
-                          className="flex-1 text-xs bg-zinc-900/50 border-zinc-700 hover:bg-zinc-800 hover:border-blue-500/50"
+                          className="flex-1 text-xs bg-zinc-900/50 border-zinc-700 hover:bg-zinc-800 hover:border-green-500/50"
                         >
                           75%
                         </Button>
@@ -658,7 +658,7 @@ export default function TokenTradePage() {
                           variant="outline"
                           size="sm"
                           onClick={() => handlePercentageClick(100)}
-                          className="flex-1 text-xs bg-zinc-900/50 border-zinc-700 hover:bg-zinc-800 hover:border-blue-500/50"
+                          className="flex-1 text-xs bg-zinc-900/50 border-zinc-700 hover:bg-zinc-800 hover:border-green-500/50"
                         >
                           100%
                         </Button>
@@ -735,8 +735,8 @@ export default function TokenTradePage() {
                     </div>
 
                     {/* Info boxes */}
-                    <div className="space-y-2 p-3 bg-blue-500/10 rounded-lg border border-blue-500/20">
-                      <div className="flex items-start gap-2 text-xs text-blue-400">
+                    <div className="space-y-2 p-3 bg-green-500/10 rounded-lg border border-green-500/20">
+                      <div className="flex items-start gap-2 text-xs text-green-400">
                         <Clock className="w-4 h-4 mt-0.5 flex-shrink-0" />
                         <span>Your limit order will be placed on the order book and executed when the market reaches your price</span>
                       </div>
